@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <title>CineVault — Discover Your Next Film</title>
+  <meta name="description" content="Discover films, explore details, and find authorized places to watch or download them.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="CineVault home"><span class="brand-mark">C</span><span>CINE<span class="brand-accent">VAULT</span></span></a>
+    <nav class="nav"><a class="active" href="#home">Discover</a><a href="#browse">Browse</a><a href="#about">About</a></nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+    <a class="top-cta" href="#browse">Explore films <span>↗</span></a>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="live-dot"></span> YOUR NEXT MOVIE NIGHT STARTS HERE</div>
+        <h1>Stories worth<br><em>keeping.</em></h1>
+        <p class="hero-copy">Explore films, discover hidden gems, and find trusted places to watch or download them.</p>
+        <a class="primary-btn" href="#browse">Explore the collection <span>→</span></a>
+        <div class="hero-meta"><span>✦ Curated discovery</span><span>✦ Film details</span><span>✦ Legal sources</span></div>
+      </div>
+      <div class="hero-art" aria-label="Abstract cinematic artwork">
+        <div class="poster poster-back"><span>THE ART<br>OF STORY</span><small>CINEMA COLLECTION</small></div>
+        <div class="poster poster-front"><div class="poster-orbit"></div><span class="poster-kicker">CINEVAULT ORIGINALS</span><strong>BEYOND<br>THE FRAME</strong><small>EVERY FILM HAS A WORLD</small></div>
+        <div class="floating-tag">✦ DISCOVER SOMETHING NEW</div>
+      </div>
+    </section>
+
+    <section class="browse-section" id="browse">
+      <div class="section-heading">
+        <div><div class="eyebrow muted">THE COLLECTION</div><h2>Find your <em>next favourite.</em></h2></div>
+        <div class="result-count" id="resultCount">6 films to explore</div>
+      </div>
+      <div class="toolbar">
+        <label class="searchbox"><span>⌕</span><input id="searchInput" type="search" placeholder="Search by movie title..." autocomplete="off"><kbd>/</kbd></label>
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="All">All films</button>
+          <button class="filter" data-filter="Action">Action</button>
+          <button class="filter" data-filter="Drama">Drama</button>
+          <button class="filter" data-filter="Sci-Fi">Sci-Fi</button>
+          <button class="filter" data-filter="Animation">Animation</button>
+        </div>
+      </div>
+      <div class="movie-grid" id="movieGrid" aria-live="polite"></div>
+      <div class="empty-state hidden" id="emptyState"><div>⌕</div><h3>No films found</h3><p>Try another title or choose a different category.</p></div>
+    </section>
+
+    <section class="info-strip" id="about">
+      <div class="info-icon">✦</div><div><h3>Discover responsibly.</h3><p>CineVault helps you find film information and legitimate viewing or download options. Availability depends on the rights holder and your region.</p></div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">C</span><span>CINE<span class="brand-accent">VAULT</span></span></a><span>© <span id="year"></span> CineVault. A film discovery project.</span><a href="#home">Back to top ↑</a></footer>
+
+  <dialog id="movieDialog" class="movie-dialog">
+    <button class="dialog-close" id="dialogClose" aria-label="Close">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
